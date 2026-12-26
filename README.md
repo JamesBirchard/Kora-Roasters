@@ -1,5 +1,5 @@
 # Kora Roasters — Specialty Coffee E-Commerce Storefront
-- Webiste's Official Link: https://kora-roasters-nu.vercel.app/
+- Website's Official Link: https://kora-roasters-nu.vercel.app/
 
 A minimalist specialty coffee roastery storefront built with **React**, **Vite**, and **CSS**. Designed as a portfolio showcase focusing on clean component architecture, variant-aware cart state management, and responsive editorial UI with zero unnecessary external libraries.
 
