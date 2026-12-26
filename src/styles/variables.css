@@ -1,0 +1,52 @@
+:root {
+  /* Color Palette — Warm Minimalist Espresso & Parchment */
+  --color-bg: #faf7f2;              /* Warm Cream (primary page background) */
+  --color-surface: #f2ece1;         /* Soft Linen / Beige (cards & subtle bands) */
+  --color-surface-elevated: #ffffff;/* Crisp Alabaster (cart drawer & modals) */
+  --color-text: #231914;            /* Deep Espresso (headings & body copy) */
+  --color-text-muted: #6e5d53;      /* Roasted Taupe (descriptions & meta) */
+  --color-accent: #8c5a3c;          /* Caramel Bronze (hover & highlights) */
+  --color-accent-hover: #6f452c;    /* Darker Bronze */
+  --color-border: #e0d6c8;          /* Warm Sand (dividers & pill borders) */
+  --color-border-strong: #c8bba8;
+  --color-success: #3e6b4f;         /* Muted Sage Green (added feedback) */
+  --color-error: #a63d2d;           /* Terracotta Red (form validation) */
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.125rem;   /* 18px */
+  --text-xl: 1.375rem;   /* 22px */
+  --text-2xl: 1.875rem;  /* 30px */
+  --text-3xl: 2.5rem;    /* 40px */
+  --text-hero: clamp(2.5rem, 5vw, 4.25rem);
+
+  /* Spacing & Layout */
+  --container-max: 1200px;
+  --container-pad: clamp(1.25rem, 4vw, 2.5rem);
+  --section-pad-y: clamp(4rem, 7vw, 6rem);
+
+  /* Border Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 4px 20px rgba(35, 25, 20, 0.05);
+  --shadow-card-hover: 0 10px 28px rgba(35, 25, 20, 0.09);
+  --shadow-drawer: -8px 0 32px rgba(35, 25, 20, 0.14);
+
+  /* Transitions */
+  --transition-fast: 160ms ease;
+  --transition-base: 260ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layering (z-index) */
+  --z-navbar: 100;
+  --z-overlay: 200;
+  --z-drawer: 210;
+}
